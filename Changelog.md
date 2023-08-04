@@ -1,4 +1,4 @@
-### v2.0.4
+### v2.0.4 (20th June 2023)
 Forest plots display correctly for analysis with larger numbers of studies.  
 
 ### v2.0.3
