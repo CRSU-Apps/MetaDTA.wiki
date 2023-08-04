@@ -1,3 +1,6 @@
+### v2.0.5 (August 2023)
+Changes to text on home page including new contact email and funding statement
+
 ### v2.0.4 (20th June 2023)
 Forest plots display correctly for analysis with larger numbers of studies.  
 
