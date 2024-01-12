@@ -1,3 +1,7 @@
+### v2.0.5 (January 2024)
+Uploading data made easier - excel files can be uploaded and non-standard characters are accepted.
+Users can now opt-out of Google Analytics.
+
 ### v2.0.5 (August 2023)
 Changes to text on home page including new contact email and funding statement
 
