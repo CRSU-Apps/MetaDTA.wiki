@@ -1,5 +1,5 @@
 ### v2.1.1 (February 2024)
-Minor changes to funding statement and MetaBayesDTA text.
+Updated funding statement and logo.
 
 ### v2.1.0 (January 2024)
 Uploading data made easier - excel files can be uploaded and non-standard characters are accepted.
