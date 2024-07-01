@@ -1,3 +1,7 @@
+### V2.1.2 (June 2024)
+Added a warning when the model doesn't converge, and removed most of the output in this case.
+Large internal improvements to the code, including modularisation.
+
 ### v2.1.1 (February 2024)
 Updated funding statement and logo.
 
