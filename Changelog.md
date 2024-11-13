@@ -1,4 +1,10 @@
-### V2.1.2 (June 2024)
+### v2.1.4 (November 2024)
+Added False Negative Rates.
+
+### v2.1.3 (August 2024)
+Fixed a bug which prevented the risk of bias piecharts from diplaying under the SROC plots.
+
+### v2.1.2 (June 2024)
 Added a warning when the model doesn't converge, and removed most of the output in this case.\
 Large internal improvements to the code, including modularisation.
 
