@@ -1,3 +1,6 @@
+### v2.1.5 (November 2024)
+Fixed the user guide download.
+
 ### v2.1.4 (November 2024)
 Added False Negative Rates.
 
